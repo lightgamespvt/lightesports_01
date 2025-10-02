@@ -12,7 +12,7 @@ const tournaments = [
     game: "Free Fire Championship",
     subtitle: "Squad Royale - Season 1",
     image: tournamentImage, 
-    date: "October 20, 2025 - 9:00 PM IST",
+    date: "October 4, 2025 - 9:00 PM IST",
     participants: "12 Squads Max (48 Players)",
     prize: "Official Certificate of Winning",
     format: "Free Fire - Squad Battle Royale - Single Match Elimination",
@@ -30,7 +30,7 @@ const tournaments = [
   // UPDATED SUBTITLE to highlight the fee and prize
   subtitle: "₹100 Entry. Winner Takes 50%",
   image: BGMIImage, 
-  date: "October 3, 2025 - 10:00 PM IST",
+  date: "October 3, 2025 - 9:00 PM IST",
   participants: "25 Squads Max (100 Players)",
   // UPDATED PRIZE: Dynamic based on 50% of collection
   prize: "50% of Total Collection for Rank #1!",
@@ -42,23 +42,7 @@ const tournaments = [
   formatIcon: Award,
   prizeIcon: DollarSign, 
   participantsIcon: Users,
-},
-  {
-    id: "clash-of-clans",
-    game: "Clash of Clans War League",
-    subtitle: "TH 16/17 Elite 5v5",
-    image: COCImage, 
-    date: "October 3, 2025 - 11:00 PM IST",
-    participants: "2 Clans Only (5v5 Format)",
-    prize: "₹400 for Winning Team!",
-    format: "Clan War - 5v5 - TH 16 & 17 Only",
-    entryFee: "₹250 per Team",
-    registrationType: "5-Player Teams only",
-    registrationLink: "https://docs.google.com/forms/d/e/1FAIpQLSeWCuNfRjkOz-Vln0CgLDSQxc4mEtaIcd0poLyqB01SdIXL9A/viewform?usp=header", 
-    formatIcon: Swords, 
-    prizeIcon: DollarSign, 
-    participantsIcon: Users,
-  },
+}
 ];
 
 // --- Detail Item Component (Unchanged) ---
