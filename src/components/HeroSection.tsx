@@ -88,7 +88,7 @@ const HeroSection = () => {
         </div>
         
         <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent leading-tight animate-fade-in">
-          Light e-sports
+          Light Games
         </h1>
         
         <div className="space-y-4 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>

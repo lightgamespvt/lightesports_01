@@ -19,7 +19,7 @@ const Footer = () => {
               // If you get a huge logo, change this line to className="w-8 h-8 rounded-full"
               className="w-62 h-32 rounded-full" 
             />
-            <span className="text-xl font-bold">Light e-sports</span>
+            <span className="text-xl font-bold">Light Games</span>
           </div>
 
           {/* 2. Copyright (Center) */}

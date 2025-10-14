@@ -12,37 +12,17 @@ const tournaments = [
     game: "Free Fire Championship",
     subtitle: "Squad Royale - Season 1",
     image: tournamentImage, 
-    date: "October 4, 2025 - 9:00 PM IST",
+    date: "October 19, 2025 - 9:00 PM IST",
     participants: "12 Squads Max (48 Players)",
-    prize: "Official Certificate of Winning",
+    prize: "100 INR",
     format: "Free Fire - Squad Battle Royale - Single Match Elimination",
-    entryFee: "Free",
+    entryFee: "20 INR only",
     registrationType: "4-Player Squads only",
     registrationLink: "https://docs.google.com/forms/d/e/1FAIpQLScsUmFpFSvpdstPJgnyC2RVTXjk8_2Mq8f5kkJr384ehS0vxg/viewform?usp=header",
     formatIcon: Award,
     prizeIcon: Trophy, 
     participantsIcon: Users,
-  },
-{
-  id: "bgmi",
-  // UPDATED TITLE for paid entry
-  game: "BGMI: 50% Prize Pool Championship", 
-  // UPDATED SUBTITLE to highlight the fee and prize
-  subtitle: "₹100 Entry. Winner Takes 50%",
-  image: BGMIImage, 
-  date: "October 3, 2025 - 9:00 PM IST",
-  participants: "25 Squads Max (100 Players)",
-  // UPDATED PRIZE: Dynamic based on 50% of collection
-  prize: "50% of Total Collection for Rank #1!",
-  format: "BGMI - Squad TPP/FPP - Single Match Elimination",
-  // UPDATED ENTRY FEE
-  entryFee: "₹100 per Team",
-  registrationType: "4-Player Squads only",
-  registrationLink: "https://docs.google.com/forms/d/e/1FAIpQLSdGQD3WfW_CWZ0bs2BwU1vYMmBgK0sL3eSR30QkBV62MQJKIw/viewform?usp=header",
-  formatIcon: Award,
-  prizeIcon: DollarSign, 
-  participantsIcon: Users,
-}
+  }
 ];
 
 // --- Detail Item Component (Unchanged) ---

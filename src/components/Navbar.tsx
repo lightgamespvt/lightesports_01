@@ -33,7 +33,7 @@ const Navbar = () => {
           />
           {/* You can keep Gamepad2 if you wish for consistency with original footer intent */}
           {/* <Gamepad2 className="w-6 h-6 text-primary" /> */} 
-          <span className="text-xl font-bold">Light e-sports</span>
+          <span className="text-xl font-bold">Light Games</span>
         </div>
 
         {/* Desktop Navigation & Join Tournament Button */}
